@@ -42,8 +42,8 @@ Consult  →  Assess  →  Design Architecture  →  Implement  →  Operate & O
 Contact our admin to discuss your cloud needs:
 
 - 🌐 Website: [mastersystem.co.id](https://mastersystem.co.id)
-- 📧 Email: **admin@example.com**
-- 📱 WhatsApp: **+62 8xx-xxxx-xxxx**
+- 📧 Email: **salamuddin.pranayan@mastersystem.co.id**
+- 📱 WhatsApp: [+62 821-3603-3568](https://wa.me/6282136033568?text=Hello%20MSI%20Awan%2C%20I%27m%20interested%20in%20AWS%20solutions)
 
 > Tell us what you need, and our team will help design the AWS solution that fits best.
 
